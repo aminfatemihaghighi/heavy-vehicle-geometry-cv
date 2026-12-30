@@ -51,3 +51,7 @@ The [portfolio research summary](https://github.com/aminfatemihaghighi/amin-port
    git clone https://github.com/aminfatemihaghighi/heavy-vehicle-geometry-cv.git
    cd heavy-vehicle-geometry-cv
    ```
+
+## Related engineering projects
+
+[Explore all eight projects and their evidence, case studies and credited repositories](PROJECTS.md).
